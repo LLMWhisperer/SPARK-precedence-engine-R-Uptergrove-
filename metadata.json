@@ -1,0 +1,6 @@
+{
+  "name": "Project SPARK Showcase",
+  "description": "Enterprise-grade static showcase for Project SPARK, rendering live data from the OSF API v2 to highlight artificial intelligence alignment research, verifiable milestones, and scientific precedence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
